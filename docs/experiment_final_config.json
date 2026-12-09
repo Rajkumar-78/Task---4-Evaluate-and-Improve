@@ -1,0 +1,16 @@
+{
+ "retrieval": {
+  "use_vector": true,
+  "use_bm25": true,
+  "use_reranker": true,
+  "use_query_rewrite": true
+ },
+ "generation": {
+  "min_confidence": 0.3,
+  "max_context_chunks": 3
+ },
+ "ingest": {
+  "csv_rows_per_chunk": 1,
+  "humanize_values": true
+ }
+}

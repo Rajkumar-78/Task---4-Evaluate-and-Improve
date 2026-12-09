@@ -1,0 +1,25 @@
+version,date,product,change
+4.0.0,2026-01-07,Atlas Gateway firmware,New export to Parquet
+4.0.1,2026-01-21,Atlas Gateway firmware,Added role-based access to reports
+4.0.2,2026-02-07,Mobile app,Added role-based access to reports
+4.0.3,2026-02-21,Atlas Gateway firmware,Security patch for TLS library
+4.1.0,2026-03-07,Atlas Gateway firmware,Added SSO group mapping
+4.1.1,2026-03-21,Beacon firmware,Reduced gateway boot time to 40 seconds
+4.1.2,2026-04-07,Mobile app,New export to Parquet
+4.1.3,2026-04-21,Atlas Gateway firmware,Fixed MQTT reconnect bug
+4.2.0,2026-05-07,Mobile app,Improved dashboard load time by 30%
+4.2.1,2026-05-21,Cirrus Cloud,Improved dashboard load time by 30%
+4.2.2,2026-06-07,Atlas Gateway firmware,Fixed MQTT reconnect bug
+4.2.3,2026-06-21,Mobile app,Improved dashboard load time by 30%
+4.3.0,2026-07-07,Mobile app,Reduced gateway boot time to 40 seconds
+4.3.1,2026-07-21,Mobile app,Security patch for TLS library
+4.3.2,2026-08-07,Cirrus Cloud,Improved dashboard load time by 30%
+4.3.3,2026-08-21,Beacon firmware,New export to Parquet
+4.4.0,2026-09-07,Cirrus Cloud,Security patch for TLS library
+4.4.1,2026-09-21,Mobile app,Fixed MQTT reconnect bug
+4.4.2,2026-10-07,Mobile app,Added anomaly alerts
+4.4.3,2026-10-21,Beacon firmware,Fixed MQTT reconnect bug
+4.5.0,2026-11-07,Cirrus Cloud,Security patch for TLS library
+4.5.1,2026-11-21,Atlas Gateway firmware,Fixed MQTT reconnect bug
+4.5.2,2026-12-07,Beacon firmware,Fixed MQTT reconnect bug
+4.5.3,2026-12-21,Cirrus Cloud,New export to Parquet

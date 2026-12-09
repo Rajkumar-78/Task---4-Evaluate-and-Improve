@@ -1,0 +1,11 @@
+plan,priority,first_response,resolution_target,support_hours
+Starter,P1,4 hours,3 business days,Business hours
+Starter,P2,1 business day,5 business days,Business hours
+Starter,P3,2 business days,10 business days,Business hours
+Business,P1,1 hour,8 hours,24/7
+Business,P2,4 hours,2 business days,Business hours
+Business,P3,1 business day,5 business days,Business hours
+Enterprise,P1,15 minutes,4 hours,24/7
+Enterprise,P2,1 hour,1 business day,24/7
+Enterprise,P3,4 hours,3 business days,Business hours
+Enterprise,P4,1 business day,10 business days,Business hours

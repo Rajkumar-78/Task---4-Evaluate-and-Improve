@@ -1,0 +1,61 @@
+ticket,opened,plan,priority,category,hours_to_resolve,status
+T-20250,2026-02-12,Starter,P3,Dashboard slow,7.3,Resolved
+T-20251,2026-02-24,Starter,P4,Firmware update,24.5,Open
+T-20252,2026-11-16,Starter,P2,Billing question,8.1,Open
+T-20253,2026-09-25,Starter,P3,Gateway reboot loop,21.4,Closed
+T-20254,2026-09-15,Business,P3,Sensor offline,7.6,Resolved
+T-20255,2026-10-18,Starter,P3,Gateway reboot loop,17.7,Resolved
+T-20256,2026-11-02,Enterprise,P1,Gateway reboot loop,2.2,Resolved
+T-20257,2026-09-08,Starter,P3,Dashboard slow,20.1,Resolved
+T-20258,2026-10-19,Starter,P4,Firmware update,7.4,Closed
+T-20259,2026-02-04,Starter,P3,SSO setup,10.8,Closed
+T-20260,2026-01-22,Enterprise,P3,Sensor offline,2.0,Resolved
+T-20261,2026-04-07,Starter,P1,Firmware update,4.4,Resolved
+T-20262,2026-04-28,Business,P3,Sensor offline,13.4,Open
+T-20263,2026-11-18,Starter,P1,Login problem,29.1,Resolved
+T-20264,2026-08-16,Business,P2,Gateway reboot loop,26.0,Resolved
+T-20265,2026-01-13,Business,P2,Dashboard slow,27.8,Closed
+T-20266,2026-09-22,Business,P3,Firmware update,4.8,Resolved
+T-20267,2026-10-24,Starter,P2,Login problem,22.5,Resolved
+T-20268,2026-08-17,Enterprise,P1,Billing question,1.9,Open
+T-20269,2026-02-20,Starter,P1,Sensor offline,20.3,Resolved
+T-20270,2026-10-08,Starter,P3,Login problem,18.7,Closed
+T-20271,2026-09-11,Enterprise,P4,Dashboard slow,6.3,Resolved
+T-20272,2026-07-05,Business,P2,Dashboard slow,13.8,Resolved
+T-20273,2026-10-19,Business,P1,Sensor offline,2.4,Resolved
+T-20274,2026-03-12,Business,P4,Sensor offline,26.4,Resolved
+T-20275,2026-08-27,Starter,P3,Dashboard slow,18.4,Open
+T-20276,2026-09-10,Enterprise,P1,Sensor offline,28.2,Resolved
+T-20277,2026-02-24,Starter,P3,Billing question,8.3,Open
+T-20278,2026-06-07,Enterprise,P2,Dashboard slow,15.3,Resolved
+T-20279,2026-11-14,Starter,P1,Dashboard slow,1.5,Resolved
+T-20280,2026-05-06,Enterprise,P2,Firmware update,16.6,Closed
+T-20281,2026-02-03,Starter,P4,Billing question,16.5,Resolved
+T-20282,2026-03-14,Enterprise,P4,Billing question,1.4,Resolved
+T-20283,2026-04-22,Business,P1,Gateway reboot loop,20.1,Resolved
+T-20284,2026-10-24,Business,P4,Billing question,27.8,Resolved
+T-20285,2026-07-01,Starter,P2,Billing question,22.1,Resolved
+T-20286,2026-04-09,Enterprise,P3,Billing question,23.7,Resolved
+T-20287,2026-08-08,Starter,P3,Gateway reboot loop,24.5,Closed
+T-20288,2026-04-08,Business,P3,Login problem,19.9,Closed
+T-20289,2026-02-25,Business,P3,Dashboard slow,10.7,Open
+T-20290,2026-09-11,Enterprise,P3,Login problem,3.6,Resolved
+T-20291,2026-05-02,Enterprise,P2,Sensor offline,18.0,Resolved
+T-20292,2026-10-17,Business,P3,Sensor offline,11.7,Open
+T-20293,2026-01-23,Business,P2,SSO setup,0.3,Open
+T-20294,2026-07-03,Business,P2,Data export,18.8,Resolved
+T-20295,2026-05-22,Enterprise,P3,SSO setup,9.9,Resolved
+T-20296,2026-04-14,Starter,P4,SSO setup,20.4,Resolved
+T-20297,2026-05-13,Enterprise,P4,Login problem,9.3,Resolved
+T-20298,2026-10-21,Enterprise,P3,Data export,14.1,Closed
+T-20299,2026-08-26,Enterprise,P2,Billing question,19.8,Resolved
+T-20300,2026-11-20,Enterprise,P4,Data export,3.0,Resolved
+T-20301,2026-04-05,Starter,P3,Login problem,1.6,Closed
+T-20302,2026-08-14,Starter,P4,Gateway reboot loop,21.6,Closed
+T-20303,2026-04-05,Business,P3,Login problem,26.8,Resolved
+T-20304,2026-03-26,Starter,P3,Firmware update,1.7,Resolved
+T-20305,2026-03-26,Business,P1,Firmware update,20.1,Open
+T-20306,2026-08-20,Business,P4,SSO setup,25.0,Open
+T-20307,2026-08-15,Starter,P3,Dashboard slow,22.6,Resolved
+T-20308,2026-11-08,Business,P4,Dashboard slow,13.3,Resolved
+T-20309,2026-06-11,Business,P2,Sensor offline,4.3,Resolved

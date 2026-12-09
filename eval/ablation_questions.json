@@ -1,0 +1,12 @@
+[
+ {"id":"A1","question":"How much time off do staff get annually?","expected_files":["pdf/leave_policy.pdf","csv/faq.csv"]},
+ {"id":"A2","question":"How long can a new dad stay home with the baby?","expected_files":["pdf/leave_policy.pdf"]},
+ {"id":"A3","question":"What is the maximum nightly price for lodging in London?","expected_files":["pdf/travel_policy.pdf"]},
+ {"id":"A4","question":"How quickly must on-call react to the worst kind of outage?","expected_files":["pdf/incident_response_plan.pdf","csv/glossary.csv"]},
+ {"id":"A5","question":"How much data per second can the flagship edge box push?","expected_files":["docx/product_atlas_gateway.docx"]},
+ {"id":"A6","question":"At what spend must buyers collect competing price offers?","expected_files":["pdf/procurement_policy.pdf"]},
+ {"id":"A7","question":"What availability percentage is guaranteed for mid-tier Cirrus customers?","expected_files":["docx/product_cirrus_cloud.docx"]},
+ {"id":"A8","question":"How soon must a leak of customer personal information be escalated to the DPO?","expected_files":["pdf/data_privacy_policy.pdf"]},
+ {"id":"A9","question":"Who do I ring at the Berlin site if there is a safety problem?","expected_files":["docx/office_guide_berlin.docx","csv/office_locations.csv"]},
+ {"id":"A10","question":"Which authentication dongles become compulsory for everybody next year?","expected_files":["docx/minutes_security_review.docx","pdf/information_security_policy.pdf"]}
+]

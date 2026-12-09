@@ -1,0 +1,13 @@
+course,audience,duration_hours,mandatory,due
+Security Awareness,All staff,1.5,Yes,Within 14 days of start; then annually
+Code of Conduct,All staff,1,Yes,Annually by Nov 30
+Data Privacy Essentials,All staff,1,Yes,Within 14 days of start
+Anti-Harassment,All staff,1,Yes,Every 12 months
+Anti-Harassment for Managers,People managers,2,Yes,Every 12 months
+Secure Coding,Engineers,4,Yes,Annually
+Incident Commander Training,On-call engineers,6,Yes,Before joining rotation
+Leading Hybrid Teams,People managers,3,No,
+Negotiation Skills,Sales,8,No,
+Cirrus Cloud Certification,"Support, Sales",12,No,
+Financial Fluency,Non-finance managers,4,No,
+Public Speaking,All staff,3,No,

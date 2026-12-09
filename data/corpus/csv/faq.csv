@@ -1,0 +1,21 @@
+id,category,question,answer
+1,HR,How many vacation days do I get?,24 days of paid annual leave per year; up to 5 days can be carried over until March 31.
+2,HR,When are performance reviews?,In June (mid-year) and December (annual).
+3,IT,How do I reset my password?,Use the self-service portal at id.northwind.example; MFA is required.
+4,IT,How do I report a phishing email?,Click the Report Phish button or email security@northwind.example.
+5,Finance,What is the daily meal limit when travelling abroad?,$85 per day for international travel.
+6,Finance,How long do I have to submit an expense claim?,30 days from the expense date.
+7,HR,Can I work from another country?,"Yes, up to 20 days per year with manager and Tax approval."
+8,IT,What is the VPN endpoint?,vpn.northwind.example; use the managed client with MFA.
+9,Legal,Where can I report ethics concerns?,Call the Ethics Hotline at 1-800-555-0199 or use the web portal.
+10,HR,How much is the learning budget?,"$1,500 per employee per year."
+11,Facilities,How do I book a meeting room?,Use the RoomBook app or the Outlook room finder.
+12,IT,How long can a laptop refresh take?,Standard laptops are refreshed every 36 months; developer laptops every 30 months.
+13,Support,What is the first response time for P1 tickets?,"15 minutes, 24/7."
+14,Sales,What is the maximum discount a sales rep can offer?,15%; discounts above 15% need director approval and above 25% need the CRO.
+15,HR,How do I enrol in benefits?,Within 30 days of your start date in PeopleHub.
+16,Finance,"Who approves expenses above $5,000?",A vice president.
+17,IT,Can I use a personal phone for work email?,"Yes, if it is enrolled in mobile device management and has a screen lock."
+18,Security,How often is the penetration test?,Once per year by an external firm.
+19,HR,What is the notice period for resignation?,"1 month for staff, 3 months for directors and above."
+20,Facilities,What are the visitor rules?,Visitors must be registered 1 day ahead and wear a visitor badge.

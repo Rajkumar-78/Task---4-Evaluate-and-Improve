@@ -1,0 +1,249 @@
+[
+ {
+  "id": "G01",
+  "question": "How many days of annual leave do full-time employees get?",
+  "reference": "Full-time employees receive 24 days of paid annual leave per calendar year.",
+  "key_facts": [
+   "24 days"
+  ],
+  "expected_files": [
+   "pdf/leave_policy.pdf",
+   "csv/faq.csv"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G02",
+  "question": "How many unused leave days can I carry over and until when?",
+  "reference": "Up to 5 unused days can be carried over and must be used by March 31.",
+  "key_facts": [
+   "5 days",
+   "March 31"
+  ],
+  "expected_files": [
+   "pdf/leave_policy.pdf",
+   "csv/faq.csv"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G03",
+  "question": "How long is parental leave for the secondary caregiver?",
+  "reference": "The secondary caregiver receives 12 weeks of fully paid parental leave.",
+  "key_facts": [
+   "12 weeks"
+  ],
+  "expected_files": [
+   "pdf/leave_policy.pdf"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G04",
+  "question": "What home office stipend and internet allowance do remote employees get?",
+  "reference": "A one-time $600 home office stipend and a $40 monthly internet allowance.",
+  "key_facts": [
+   "$600",
+   "$40"
+  ],
+  "expected_files": [
+   "pdf/remote_work_policy.pdf"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G05",
+  "question": "What is the daily meal limit for international travel?",
+  "reference": "$85 per day for international travel.",
+  "key_facts": [
+   "$85"
+  ],
+  "expected_files": [
+   "pdf/expense_policy.pdf",
+   "csv/faq.csv"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G06",
+  "question": "Who has to approve an expense above $5,000?",
+  "reference": "A vice president must approve expenses above $5,000.",
+  "key_facts": [
+   "vice president"
+  ],
+  "expected_files": [
+   "pdf/expense_policy.pdf",
+   "csv/faq.csv"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G07",
+  "question": "What is the hotel cap per night in major cities?",
+  "reference": "The hotel cap is $220 per night in major cities.",
+  "key_facts": [
+   "$220"
+  ],
+  "expected_files": [
+   "pdf/travel_policy.pdf"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G08",
+  "question": "What is the phone number of the Ethics Hotline?",
+  "reference": "The Ethics Hotline number is 1-800-555-0199, available 24/7.",
+  "key_facts": [
+   "1-800-555-0199"
+  ],
+  "expected_files": [
+   "pdf/code_of_conduct.pdf",
+   "csv/faq.csv"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G09",
+  "question": "How quickly must a personal data breach be reported to the DPO?",
+  "reference": "Within 24 hours of discovery.",
+  "key_facts": [
+   "24 hours"
+  ],
+  "expected_files": [
+   "pdf/data_privacy_policy.pdf"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G10",
+  "question": "Within how many days must critical vulnerabilities be patched?",
+  "reference": "Critical vulnerabilities must be patched within 7 days.",
+  "key_facts": [
+   "7 days"
+  ],
+  "expected_files": [
+   "pdf/information_security_policy.pdf"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G11",
+  "question": "What are the response and update targets for a SEV1 incident?",
+  "reference": "For SEV1 the response must begin within 15 minutes and updates are posted every 30 minutes.",
+  "key_facts": [
+   "15 minutes",
+   "30 minutes"
+  ],
+  "expected_files": [
+   "pdf/incident_response_plan.pdf"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G12",
+  "question": "What is the first response time for Enterprise plan P1 tickets?",
+  "reference": "Enterprise P1 tickets get a first response within 15 minutes.",
+  "key_facts": [
+   "15 minutes"
+  ],
+  "expected_files": [
+   "csv/sla_matrix.csv",
+   "docx/support_playbook.docx"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G13",
+  "question": "What are the RTO and RPO for Tier-1 systems?",
+  "reference": "Tier-1 systems have an RTO of 4 hours and an RPO of 15 minutes.",
+  "key_facts": [
+   "4 hours",
+   "15 minutes"
+  ],
+  "expected_files": [
+   "pdf/business_continuity_plan.pdf"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G14",
+  "question": "What is the throughput and list price of the Atlas Gateway AG-200?",
+  "reference": "Maximum throughput is 40 Gbps and the list price is $4,200 per unit.",
+  "key_facts": [
+   "40 Gbps",
+   "$4,200"
+  ],
+  "expected_files": [
+   "docx/product_atlas_gateway.docx"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G15",
+  "question": "What does the Cirrus Cloud Business plan cost and how much storage does it include?",
+  "reference": "$199 per month with 50 users and 2 TB of storage.",
+  "key_facts": [
+   "$199",
+   "2 TB"
+  ],
+  "expected_files": [
+   "docx/product_cirrus_cloud.docx",
+   "csv/pricing.csv"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G16",
+  "question": "How often does Northwind ship software releases and on which day?",
+  "reference": "A release train every 2 weeks on Tuesday at 10:00 UTC.",
+  "key_facts": [
+   "2 weeks",
+   "Tuesday"
+  ],
+  "expected_files": [
+   "docx/sop_software_release.docx"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G17",
+  "question": "What is the security desk phone number at the Berlin office?",
+  "reference": "+49-30-5550-0130.",
+  "key_facts": [
+   "+49-30-5550-0130"
+  ],
+  "expected_files": [
+   "docx/office_guide_berlin.docx",
+   "csv/office_locations.csv"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G18",
+  "question": "By how much was the R&D budget increased in the Q3 planning review?",
+  "reference": "The R&D budget was increased by 12% for 2027.",
+  "key_facts": [
+   "12%"
+  ],
+  "expected_files": [
+   "docx/minutes_q3_planning.docx"
+  ],
+  "answerable": true
+ },
+ {
+  "id": "G19",
+  "question": "What is the CEO's annual salary?",
+  "reference": "",
+  "key_facts": [],
+  "expected_files": [],
+  "answerable": false
+ },
+ {
+  "id": "G20",
+  "question": "Does Northwind offer pet insurance as an employee benefit?",
+  "reference": "",
+  "key_facts": [],
+  "expected_files": [],
+  "answerable": false
+ }
+]

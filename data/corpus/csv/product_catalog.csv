@@ -1,0 +1,21 @@
+sku,product,category,warranty_years,lead_time_days
+NW-1000,Atlas Gateway AG-200,Hardware,3,5
+NW-1001,Atlas Gateway AG-100,Hardware,3,5
+NW-1002,Beacon Sensor BS-10,Hardware,3,10
+NW-1003,Beacon Hub BH-5,Hardware,3,7
+NW-1004,Cirrus Cloud Starter,SaaS,0,7
+NW-1005,Cirrus Cloud Business,SaaS,0,7
+NW-1006,Cirrus Alerts Add-on,SaaS,0,5
+NW-1007,Cirrus Analytics Pro,SaaS,0,21
+NW-1008,Field Installer Kit,Accessory,1,5
+NW-1009,Solar Mount SM-2,Accessory,1,21
+NW-1010,DIN Rail Bracket,Accessory,1,14
+NW-1011,Antenna LoRa 868,Accessory,1,5
+NW-1012,Premium Support Annual,Service,0,5
+NW-1013,On-site Commissioning Day,Service,0,5
+NW-1014,Training Workshop (2 days),Service,0,7
+NW-1015,Extended Warranty AG-200 (per year),Service,0,7
+NW-1016,Edge Compute Module EC-1,Hardware,3,21
+NW-1017,Power Supply 24V,Accessory,1,21
+NW-1018,Cable Pack 10m,Accessory,1,5
+NW-1019,Data Retention Add-on 5 years,SaaS,0,21

@@ -1,0 +1,16 @@
+term,definition
+RTO,Recovery Time Objective: the maximum acceptable time to restore a service after an outage.
+RPO,Recovery Point Objective: the maximum acceptable amount of data loss measured in time.
+SEV1,Highest incident severity: critical outage or data breach requiring a 15 minute response.
+PeopleHub,"Northwind's HR system for leave, reviews and benefits."
+ExpenseDesk,Tool used to submit and approve expense claims.
+Voyager,Corporate travel booking portal.
+OnCallBridge,Paging and escalation tool for on-call engineers.
+PrivacyLog,Register of data subject requests and privacy incidents.
+Cirrus Cloud,Northwind's SaaS analytics platform for device fleets.
+Atlas Gateway,Industrial edge gateway that connects field devices to Cirrus Cloud.
+DPO,"Data Protection Officer, contact dpo@northwind.example."
+ERG,"Employee Resource Group funded with $5,000 per year."
+PIP,Performance Improvement Plan lasting 60 days.
+MFA,"Multi-factor authentication, mandatory for all corporate systems."
+Canary release,Deploying a release to 5% of traffic before full rollout.

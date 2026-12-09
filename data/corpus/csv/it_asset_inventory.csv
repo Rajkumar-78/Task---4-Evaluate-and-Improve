@@ -1,0 +1,51 @@
+asset_id,type,vendor,location,purchase_month,status
+A-3000,Monitor,Lenovo,Sydney,2022-07,Retired
+A-3001,Docking station,HP,Toronto,2022-04,Retired
+A-3002,Laptop,HP,Sydney,2025-01,In stock
+A-3003,Docking station,HP,Singapore,2026-12,In use
+A-3004,Monitor,Apple,Dublin,2025-08,In use
+A-3005,Phone,HP,Sydney,2023-08,In use
+A-3006,Docking station,Dell,Austin,2022-11,Retired
+A-3007,Docking station,Lenovo,Berlin,2022-05,Retired
+A-3008,Monitor,HP,Toronto,2024-06,Retired
+A-3009,Docking station,Apple,Singapore,2022-08,In use
+A-3010,Phone,Lenovo,Austin,2022-11,In use
+A-3011,Monitor,Lenovo,Austin,2022-10,In use
+A-3012,Monitor,HP,Bengaluru,2022-10,In use
+A-3013,Phone,Apple,Dublin,2023-10,In use
+A-3014,Phone,Dell,Berlin,2026-01,In stock
+A-3015,Docking station,Lenovo,Sydney,2022-10,In use
+A-3016,Phone,Dell,London,2026-01,In stock
+A-3017,Phone,Dell,Sydney,2026-11,In stock
+A-3018,Docking station,HP,Austin,2022-07,In stock
+A-3019,Monitor,HP,Dublin,2023-12,In stock
+A-3020,Docking station,HP,Dublin,2026-05,In stock
+A-3021,Laptop,Apple,Bengaluru,2025-04,Retired
+A-3022,Phone,Dell,Sydney,2025-06,In use
+A-3023,Monitor,Apple,Dublin,2024-06,In stock
+A-3024,Laptop,Lenovo,Singapore,2022-04,Retired
+A-3025,Monitor,HP,Dublin,2025-08,In use
+A-3026,Phone,Lenovo,London,2025-12,In use
+A-3027,Phone,HP,Singapore,2026-09,In stock
+A-3028,Phone,Apple,Sydney,2025-05,In stock
+A-3029,Monitor,Dell,Singapore,2023-06,In use
+A-3030,Monitor,Lenovo,Berlin,2025-05,In stock
+A-3031,Monitor,Apple,London,2023-06,In use
+A-3032,Laptop,Lenovo,Singapore,2024-01,In use
+A-3033,Monitor,HP,Singapore,2022-01,In stock
+A-3034,Docking station,HP,Dublin,2024-03,In use
+A-3035,Docking station,Dell,Singapore,2022-07,Retired
+A-3036,Laptop,Lenovo,London,2023-10,In stock
+A-3037,Monitor,Dell,London,2026-07,In use
+A-3038,Docking station,HP,Sydney,2024-10,Retired
+A-3039,Laptop,Dell,Singapore,2023-11,In use
+A-3040,Laptop,Lenovo,Singapore,2023-03,In use
+A-3041,Laptop,HP,Berlin,2025-12,Retired
+A-3042,Laptop,Lenovo,Singapore,2024-12,In stock
+A-3043,Laptop,Lenovo,Dublin,2024-11,In use
+A-3044,Laptop,Lenovo,Sydney,2023-05,In use
+A-3045,Laptop,Lenovo,London,2024-10,In stock
+A-3046,Laptop,HP,Dublin,2024-12,Retired
+A-3047,Docking station,HP,Singapore,2022-10,In use
+A-3048,Phone,Apple,Sydney,2022-02,In use
+A-3049,Phone,Dell,Austin,2023-08,Retired
